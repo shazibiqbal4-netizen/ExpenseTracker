@@ -34,6 +34,7 @@ struct DashboardView: View {
                         VStack(spacing: 10) {
                             Text("Total Balance")
                                 .font(.title)
+                                .bold()
                                 .foregroundStyle(.white)
                                 .frame(maxWidth: .infinity)
 
@@ -44,7 +45,7 @@ struct DashboardView: View {
                         }
                         .frame(maxWidth: .infinity)
                         .padding(30)
-                        .background(Color.orange)
+                        .background(Color.blue.opacity(0.9))
                         .clipShape(RoundedRectangle(cornerRadius: 20))
 
                         HStack(spacing: 10) {
@@ -58,7 +59,7 @@ struct DashboardView: View {
                             }
                             .padding()
                             .frame(maxWidth: .infinity, alignment: .leading)
-                            .background(Color.green.opacity(0.40))
+                            .background(Color.green.opacity(0.90))
                             .clipShape(RoundedRectangle(cornerRadius: 15))
 
                             VStack(alignment: .leading, spacing: 10) {
@@ -71,16 +72,15 @@ struct DashboardView: View {
                             }
                             .padding()
                             .frame(maxWidth: .infinity, alignment: .leading)
-                            .background(Color.red.opacity(0.40))
+                            .background(Color.red.opacity(0.90))
                             .clipShape(RoundedRectangle(cornerRadius: 15))
                         }
 
                         HStack {
                             Text("Transactions")
                                 .font(.headline)
-                                .foregroundStyle(.white)
                                 .bold()
-
+                                .foregroundStyle(.black)
                             Spacer()
 
                             Button("See All") {
@@ -95,11 +95,12 @@ struct DashboardView: View {
                                 systemImage: "tray",
                                 description: Text("This month has no income or expense yet.")
                             )
+                            .foregroundStyle(Color.black)
                         } else {
                             ForEach(groupedTransactions, id: \.date) { group in
                                 Text(group.date.formatted(date: .complete, time: .omitted))
                                     .font(.headline)
-                                    .foregroundStyle(.orange)
+                                    .foregroundStyle(.black)
                                     .frame(maxWidth: .infinity, alignment: .leading)
 
                                 ForEach(group.items) { transaction in
@@ -113,7 +114,7 @@ struct DashboardView: View {
                 .toolbar {
                     ToolbarItem(placement: .topBarLeading) {
                         Text("Expense Tracker")
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(.black)
                             .font(.title)
                             .bold()
                     }
@@ -130,6 +131,7 @@ struct DashboardView: View {
                 Image(systemName: "chevron.left")
                     .font(.headline)
                     .padding(8)
+                    .foregroundStyle(Color.black)
             }
 
             Spacer()
@@ -146,15 +148,16 @@ struct DashboardView: View {
                 Image(systemName: "chevron.right")
                     .font(.headline)
                     .padding(8)
+                    .foregroundStyle(Color.black)
             }
         }
-        .foregroundStyle(.white)
+        .foregroundStyle(.black)
         .padding(.horizontal, 8)
         .padding(.vertical, 6)
-        .background(Color.black.opacity(0.35))
+        .background(Color.gray.opacity(0.2))
         .overlay(
             RoundedRectangle(cornerRadius: 12)
-                .stroke(Color.orange.opacity(0.7), lineWidth: 1)
+                .stroke(Color.black.opacity(0.7), lineWidth: 1)
         )
         .clipShape(RoundedRectangle(cornerRadius: 12))
     }

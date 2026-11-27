@@ -27,6 +27,9 @@
 		528F5E0230A84CF900603128 /* ExpenseTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExpenseTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		528F5E1230A84CFE00603128 /* ExpenseTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ExpenseTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		528F5E1C30A84CFE00603128 /* ExpenseTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ExpenseTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		52906E7930B58D8900703C4D /* ExpenseTracker.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = ExpenseTracker.xcodeproj; sourceTree = "<group>"; };
+		52B866BF30B6A19100B5F09D /* ExpenseTracker.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = ExpenseTracker.xcodeproj; sourceTree = "<group>"; };
+		52B866F630B6A99B00B5F09D /* ExpenseTracker.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = ExpenseTracker.xcodeproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -88,6 +91,27 @@
 				528F5E0230A84CF900603128 /* ExpenseTracker.app */,
 				528F5E1230A84CFE00603128 /* ExpenseTrackerTests.xctest */,
 				528F5E1C30A84CFE00603128 /* ExpenseTrackerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		52906E7A30B58D8900703C4D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		52B866C130B6A19100B5F09D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		52B866F830B6A99B00B5F09D /* Products */ = {
+			isa = PBXGroup;
+			children = (
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -198,6 +222,20 @@
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 528F5E0330A84CF900603128 /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 52B866F830B6A99B00B5F09D /* Products */;
+					ProjectRef = 52B866F630B6A99B00B5F09D /* ExpenseTracker.xcodeproj */;
+				},
+				{
+					ProductGroup = 52906E7A30B58D8900703C4D /* Products */;
+					ProjectRef = 52906E7930B58D8900703C4D /* ExpenseTracker.xcodeproj */;
+				},
+				{
+					ProductGroup = 52B866C130B6A19100B5F09D /* Products */;
+					ProjectRef = 52B866BF30B6A19100B5F09D /* ExpenseTracker.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				528F5E0130A84CF900603128 /* ExpenseTracker */,

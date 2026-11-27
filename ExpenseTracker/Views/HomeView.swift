@@ -13,19 +13,19 @@ struct HomeView: View {
             VStack(spacing: 20) {
                 ZStack {
                     Circle()
-                        .fill(Color.orange)
+                        .fill(Color.blue)
                         .frame(width: 140, height: 140)
-                        .shadow(color: .orange.opacity(0.5), radius: 20)
+                        .shadow(color: .blue.opacity(0.5), radius: 20)
 
                     Image(systemName: "chart.line.uptrend.xyaxis")
                         .font(.system(size: 56, weight: .bold))
-                        .foregroundStyle(.black)
+                        .foregroundStyle(.white)
                 }
 
                 Text("Expense Tracker")
                     .font(.title)
                     .bold()
-                    .foregroundStyle(.white)
+                    .foregroundStyle(.blue)
             }
         }
     }
