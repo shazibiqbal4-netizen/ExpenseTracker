@@ -24,31 +24,31 @@ struct SettingsView: View {
                     HStack(spacing: 20) {
                         
                         Image(systemName: "person.crop.circle.fill")
-                            .font(.system(size: 45))
-                            .foregroundStyle(.white)
+                            .font(.system(size: 60))
+                            .foregroundStyle(.blue)
                         
                         VStack(alignment: .leading, spacing: 6) {
                             
                             Text("My Profile")
                                 .font(.headline)
                                 .bold()
-                                .foregroundStyle(Color.white)
+                                .foregroundStyle(Color.black)
                             
                             Text("View and edit your profile")
                                 .font(.subheadline)
-                                .foregroundStyle(Color.white)
+                                .foregroundStyle(Color.black)
                         }
                         
                         Spacer()
                         
                         Image(systemName: "chevron.right")
-                            .foregroundStyle(.white)
+                            .foregroundStyle(.black)
                             .font(.headline)
                     }
                     
                     .padding()
                     .frame(maxWidth: .infinity , minHeight: 100)
-                    .background(Color.blue.opacity(0.90))
+                    .background(Color.gray.opacity(0.20))
                     .clipShape(RoundedRectangle(cornerRadius: 20))
                 }
                 .buttonStyle(.plain)
@@ -70,19 +70,18 @@ struct SettingsView: View {
                     }
                     .bold()
                     .pickerStyle(.segmented)
-                    .padding()
-//                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .foregroundStyle(Color.black)
-                    .background(Color.gray.opacity(0.20))
-                    .clipShape(RoundedRectangle(cornerRadius: 15))
                 }
+                .padding()
+                .frame(maxWidth: .infinity)
+                .background(Color.gray.opacity(0.20))
+                .clipShape(RoundedRectangle(cornerRadius: 15))
                 
                 VStack(alignment: .leading, spacing: 15) {
 
                     HStack(spacing: 15) {
 
                         Image(systemName: "bell.fill")
-                            .font(.system(size: 25))
+                            .font(.system(size: 50))
                             .foregroundStyle(.blue)
 
                         VStack(alignment: .leading, spacing: 5) {
@@ -92,7 +91,7 @@ struct SettingsView: View {
                                 .foregroundStyle(.black)
 
                             Text("Manage your app notifications")
-                                .font(.caption)
+                                .font(.subheadline)
                                 .foregroundStyle(.gray)
                         }
 
@@ -104,6 +103,30 @@ struct SettingsView: View {
                 }
                 .padding()
                 .background(Color.gray.opacity(0.2))
+                .clipShape(RoundedRectangle(cornerRadius: 15))
+                
+                HStack(spacing: 20){
+                    Image(systemName: "lock.shield")
+                        .font(.system(size: 50))
+                        .foregroundStyle(.blue)
+                    
+                    VStack(alignment: .leading, spacing: 5){
+                        Text("Privacy & Security")
+                            .bold()
+                        
+                        Text("Keep Your data safe and secure")
+                            .font(.subheadline)
+                    }
+                    Spacer()
+                    
+                    Image(systemName: "chevron.right")
+                        .foregroundStyle(.black)
+                        .font(.headline)
+                    
+                }
+                .padding()
+                .frame(maxWidth:.infinity , minHeight: 100)
+                .background(Color.gray.opacity(0.20))
                 .clipShape(RoundedRectangle(cornerRadius: 15))
                 
                 
