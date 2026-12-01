@@ -81,6 +81,12 @@ class TransactionViewModel: ObservableObject {
             print("Failed to save transactions: \(error)")
         }
     }
+    
+    
+    func deleteAllTransactions() {
+        transactions.removeAll()
+        UserDefaults.standard.removeObject(forKey: storageKey)
+    }
 
     private func loadTransactions() {
         guard let data = UserDefaults.standard.data(forKey: storageKey) else { return }
@@ -92,3 +98,6 @@ class TransactionViewModel: ObservableObject {
         }
     }
 }
+
+
+

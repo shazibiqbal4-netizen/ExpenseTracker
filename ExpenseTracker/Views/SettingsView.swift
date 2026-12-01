@@ -106,7 +106,7 @@ struct SettingsView: View {
                 .background(Color.gray.opacity(0.2))
                 .clipShape(RoundedRectangle(cornerRadius: 15))
                 
-                NavigationLink(destination: PrivacySecurityView()) {
+                NavigationLink(destination: PrivacySecurityView(viewModel: TransactionViewModel())) {
                     
                     HStack(spacing: 20){
                         Image(systemName: "lock.shield")
