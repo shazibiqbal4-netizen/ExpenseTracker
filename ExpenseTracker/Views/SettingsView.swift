@@ -16,8 +16,9 @@ struct SettingsView: View {
 
 
         NavigationStack {
+            
 
-            VStack(spacing: 20){
+            VStack(spacing: 25){
                 NavigationLink(destination: MyProfileView()) {
                     
                     
@@ -105,34 +106,70 @@ struct SettingsView: View {
                 .background(Color.gray.opacity(0.2))
                 .clipShape(RoundedRectangle(cornerRadius: 15))
                 
-                HStack(spacing: 20){
-                    Image(systemName: "lock.shield")
-                        .font(.system(size: 50))
-                        .foregroundStyle(.blue)
+                NavigationLink(destination: PrivacySecurityView()) {
                     
-                    VStack(alignment: .leading, spacing: 5){
-                        Text("Privacy & Security")
-                            .bold()
+                    HStack(spacing: 20){
+                        Image(systemName: "lock.shield")
+                            .font(.system(size: 50))
+                            .foregroundStyle(.blue)
                         
-                        Text("Keep Your data safe and secure")
-                            .font(.subheadline)
+                        VStack(alignment: .leading, spacing: 5){
+                            Text("Privacy & Security")
+                                .bold()
+                            
+                            Text("Keep Your data safe and secure")
+                                .font(.subheadline)
+                        }
+                        Spacer()
+                        
+                        Image(systemName: "chevron.right")
+                            .foregroundStyle(.black)
+                            .font(.headline)
+                        
+                        
                     }
-                    Spacer()
-                    
-                    Image(systemName: "chevron.right")
-                        .foregroundStyle(.black)
-                        .font(.headline)
+                    .padding()
+                    .frame(maxWidth:.infinity , minHeight: 100)
+                    .background(Color.gray.opacity(0.20))
+                    .clipShape(RoundedRectangle(cornerRadius: 15))
                     
                 }
-                .padding()
-                .frame(maxWidth:.infinity , minHeight: 100)
-                .background(Color.gray.opacity(0.20))
-                .clipShape(RoundedRectangle(cornerRadius: 15))
+                .buttonStyle(.plain)
+                
+                
+                NavigationLink(destination: AboutView()) {
+                    HStack(spacing:20){
+                        Image(systemName: "info.circle.fill")
+                            .font(.system(size: 50))
+                            .foregroundStyle(.blue)
+                        
+                        VStack(alignment: .leading , spacing: 10 ){
+                            Text("About App")
+                                .bold()
+                            
+                            Text("App information and version detail")
+                                .font(.subheadline)
+                        }
+                        
+                        Spacer()
+                        
+                        Image(systemName: "chevron.right")
+                            .foregroundStyle(.black)
+                            .font(.headline)
+                        
+                    }
+                    .padding()
+                    .frame(maxWidth: .infinity , minHeight: 100)
+                    .background(Color.gray.opacity(0.20))
+                    .clipShape(RoundedRectangle(cornerRadius: 15))
+                }
+                .buttonStyle(.plain)
                 
                 
             }
-            .padding()
-            Spacer()
+            .padding(.horizontal)
+            .padding(.top, 0)
+             Spacer()
             .frame(maxWidth: .infinity , maxHeight: .infinity)
             .appBackground()
 
