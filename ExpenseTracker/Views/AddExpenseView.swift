@@ -50,6 +50,7 @@ struct AddExpenseView: View {
                     }
                     .padding()
                     .background(Color.gray.opacity(0.2))
+                    .clipShape(RoundedRectangle(cornerRadius: 20))
                     .overlay {
                          RoundedRectangle(cornerRadius: 20)
                         .stroke(Color.black.opacity(0.7), lineWidth: 1)
@@ -100,6 +101,7 @@ struct AddExpenseView: View {
                         .padding()
                         .frame(maxWidth: .infinity)
                         .background(Color.gray.opacity(0.2))
+                        .clipShape(RoundedRectangle(cornerRadius: 20))
                         .overlay{
                             RoundedRectangle(cornerRadius: 20)
                                 .stroke(Color.black.opacity(0.7), lineWidth: 1)

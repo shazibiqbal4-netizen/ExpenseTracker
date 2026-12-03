@@ -16,7 +16,6 @@ struct SettingsView: View {
 
 
         NavigationStack {
-            
 
             VStack(spacing: 25){
                 NavigationLink(destination: MyProfileView()) {

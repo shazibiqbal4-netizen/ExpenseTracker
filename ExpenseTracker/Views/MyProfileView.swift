@@ -24,8 +24,9 @@ struct MyProfileView: View {
                     .frame(maxWidth: .infinity)
                     .foregroundStyle(Color.black)
                     .background(Color.gray.opacity(0.2))
+                    .clipShape(RoundedRectangle(cornerRadius: 20))
                     .overlay{
-                        RoundedRectangle(cornerRadius: 0)
+                        RoundedRectangle(cornerRadius: 20)
                             .stroke(Color.black.opacity(0.7), lineWidth: 1)
                     }
             
@@ -36,8 +37,9 @@ struct MyProfileView: View {
                     .frame(maxWidth: .infinity)
                     .foregroundStyle(Color.black)
                     .background(Color.gray.opacity(0.2))
+                    .clipShape(RoundedRectangle(cornerRadius: 20))
                     .overlay{
-                        RoundedRectangle(cornerRadius: 0)
+                        RoundedRectangle(cornerRadius: 20)
                             .stroke(Color.black.opacity(0.7), lineWidth: 1)
                     }
             
@@ -47,8 +49,9 @@ struct MyProfileView: View {
                     .frame(maxWidth: .infinity)
                     .foregroundStyle(Color.black)
                     .background(Color.gray.opacity(0.2))
+                    .clipShape(RoundedRectangle(cornerRadius: 20))
                     .overlay{
-                        RoundedRectangle(cornerRadius: 0)
+                        RoundedRectangle(cornerRadius: 20)
                             .stroke(Color.black.opacity(0.7), lineWidth: 1)
                     }
                 
@@ -64,7 +67,7 @@ struct MyProfileView: View {
                             .bold()
                             .foregroundStyle(Color.white)
                             .background(Color.blue)
-                            .clipShape(RoundedRectangle(cornerRadius: 10))
+                            .clipShape(RoundedRectangle(cornerRadius: 15))
                     }
                 }
                 
